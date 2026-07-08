@@ -10,7 +10,21 @@
     <h1>To-Do List</h1>
     <div class="input-row">
       <input type="text" id="taskInput" placeholder="Tulis tugas baru...">
+      <select id="priorityInput">
+        <option value="Low">Rendah</option>
+        <option value="Medium">Sedang</option>
+        <option value="High">Tinggi</option>
+      </select>
       <button id="addBtn">Tambah</button>
+    </div>
+    <div class="filter-row">
+      <label>Filter prioritas:</label>
+      <select id="filterInput">
+        <option value="All">Semua</option>
+        <option value="Low">Rendah</option>
+        <option value="Medium">Sedang</option>
+        <option value="High">Tinggi</option>
+      </select>
     </div>
     <ul id="taskList"></ul>
   </div>
